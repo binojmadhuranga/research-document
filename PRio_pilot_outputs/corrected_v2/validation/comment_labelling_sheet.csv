@@ -1,0 +1,97 @@
+item_id,url,kind,body,rater1_label,rater2_label
+C001,https://github.com/mlflow/mlflow/pull/16112#discussion_r2144314257,inline_comment,@TomeHirata Let's add a comment on why prebuilt needs to be force-reinstalled.,,
+C002,https://github.com/getsentry/sentry/pull/90516#pullrequestreview-2800458358,review,,,
+C003,https://github.com/calcom/cal.diy/pull/19596#discussion_r1973759751,inline_comment,"We should avoid conditional hooks. Let's just use the condition to enable the query.
+
+```suggestion
+  const oooForMembers = trpc.viewer.teams.legacyListMembers.useInfiniteQuery(
+    { limit: 10, searchText: debouncedSearchMember },
+    {
+      enabled: oooType === OutOfOfficeTab.TEAM,
+      getNextPageParam: (lastPage) => lastPage.nextCursor,
+    }
+  );
+```",,
+C004,https://github.com/liam-hq/liam/pull/585#discussion_r1931695149,inline_comment,Thanks 😄 ,,
+C005,https://github.com/microsoft/aspire/pull/9657#pullrequestreview-2891105645,review,,,
+C006,https://github.com/novuhq/novu/pull/7736#pullrequestreview-2621282126,review,,,
+C007,https://github.com/oven-sh/bun/pull/16586#pullrequestreview-2566032591,review,i think there is a bug bbut this change is correct,,
+C008,https://github.com/mlflow/mlflow/pull/14346#pullrequestreview-2574642049,review,,,
+C009,https://github.com/microsoft/aspire/pull/8577#discussion_r2030481592,inline_comment,Is this the error that shows up in the CLI?,,
+C010,https://github.com/getsentry/sentry/pull/93538#pullrequestreview-2936382632,review,,,
+C011,https://github.com/microsoft/aspire/pull/9748#pullrequestreview-2906424903,review,,,
+C012,https://github.com/airbytehq/airbyte/pull/62108#pullrequestreview-2964777382,review,,,
+C013,https://github.com/novuhq/novu/pull/7802#discussion_r1974977794,inline_comment,"```
+  @ ApiPropertyOptional({
+    description: 'Optional context object for additional error details.',
+    type: 'object',
+    required: false,
+    additionalProperties: true,
+    example: {
+      workflowId: 'some_wf_id',
+      stepId: 'some_wf_id',
+    },
+  })
+```",,
+C014,https://github.com/mlflow/mlflow/pull/16112#issuecomment-2948320151,discussion_comment,/cvt langgraph,,
+C015,https://github.com/microsoft/aspire/pull/9620#discussion_r2119734644,inline_comment,Not fully. It works if the docker file uses exposes but we want to use whatever is defined in the appmodel as the source of truth ,,
+C016,https://github.com/microsoft/vscode/pull/251028#issuecomment-2956889441,discussion_comment,"the `event as any as IMouseWheelEvent` is safe, as the deltaX/Y parameters aren't needed to pass the scrolling event across. It gets eventually converted to a `StandardWheelEvent` further down the line.
+
+verified scrolling behavior with mouse and trackpads on both macOS and windows.",,
+C017,https://github.com/mlflow/mlflow/pull/14860#pullrequestreview-2662832271,review,Looks good - great way to avoid this Exception that dbconnect now throws. Thanks @serena-ruan !!,,
+C018,https://github.com/mlflow/mlflow/pull/14346#pullrequestreview-2574652662,review,LGTM!,,
+C019,https://github.com/mlflow/mlflow/pull/14860#pullrequestreview-2662851587,review,,,
+C020,https://github.com/getsentry/sentry/pull/94169#discussion_r2168244550,inline_comment,"It is just about exporting the result of this function.
+https://github.com/getsentry/sentry/blob/001eaff9ff8dc992ff54b4f4fadcdc383c630426/static/app/gettingStartedDocs/javascript/nextjs.tsx#L564-L566
+
+",,
+C021,https://github.com/mlflow/mlflow/pull/16009#discussion_r2120562230,inline_comment,"```suggestion
+    # Check for forbidden trace UI iframe in cell outputs
+    if outputs := cell.get(""outputs""):
+```",,
+C022,https://github.com/microsoft/vscode/pull/251589#pullrequestreview-2931717488,review,,,
+C023,https://github.com/microsoft/aspire/pull/9399#issuecomment-2892708115,discussion_comment,This is intentional behavior. The dashboard follow's standard ASP.NET Core behavior of listing endpoints it is listening on. Then the dashboard adds an extra link at the end that includes the token.,,
+C024,https://github.com/novuhq/novu/pull/7802#pullrequestreview-2650024578,review,--- ,,
+C025,https://github.com/prebid/Prebid.js/pull/12744#pullrequestreview-2606690951,review,,,
+C026,https://github.com/liam-hq/liam/pull/2186#discussion_r2167973744,inline_comment,Awesome!! @claude Please implement this comment?,,
+C027,https://github.com/calcom/cal.diy/pull/19596#issuecomment-2713212209,discussion_comment,conflicts🙂,,
+C028,https://github.com/oven-sh/bun/pull/18877#pullrequestreview-2751511953,review,,,
+C029,https://github.com/mlflow/mlflow/pull/14821#pullrequestreview-2656164727,review,,,
+C030,https://github.com/getsentry/sentry/pull/94169#pullrequestreview-2957633331,review,,,
+C031,https://github.com/microsoft/vscode/pull/251374#pullrequestreview-2924523835,review,,,
+C032,https://github.com/microsoft/aspire/pull/9655#issuecomment-2937202234,discussion_comment,@radical should we open `*.vsblob.vsassets.io` for this agent per firewall blocks above,,
+C033,https://github.com/liam-hq/liam/pull/598#pullrequestreview-2577128322,review,LGTM 👍🏻 ,,
+C034,https://github.com/mlflow/mlflow/pull/16014#discussion_r2120534310,inline_comment,Remove this test as it is already covered by #2 above.,,
+C035,https://github.com/mlflow/mlflow/pull/15877#issuecomment-2908562660,discussion_comment,LGTM,,
+C036,https://github.com/calcom/cal.diy/pull/21332#pullrequestreview-2854262930,review,,,
+C037,https://github.com/mlflow/mlflow/pull/14860#discussion_r1982497448,inline_comment,"```suggestion
+def _parse_requirement_name(req: str) -> str:
+```
+
+Let's rename this. `fetch` sounds like we make an HTTP request to fetch the name.",,
+C038,https://github.com/calcom/cal.diy/pull/21439#pullrequestreview-2861960863,review,,,
+C039,https://github.com/liam-hq/liam/pull/1460#discussion_r2057927179,inline_comment,"We implemented a policy on the application side to comprehensively use overridden types.
+- This is because, due to the nature of some database functions, there are cases where we don’t want certain fields to be provided from the application side, and thus we override the types accordingly.",,
+C040,https://github.com/calcom/cal.diy/pull/19596#discussion_r1973949899,inline_comment,"Can we make it something like :
+```
+const reportingUserIds = teamMembers
+  .filter(({ id }) => ownerOrAdminTeamIds.includes(id))
+  .flatMap(({ members }) => 
+    members
+      .filter(({ accepted, userId }) => accepted && userId !== ctx.user.id)
+      .map(({ userId }) => userId)
+  );
+```
+Looks more readable",,
+C041,https://github.com/microsoft/aspire/pull/10064#pullrequestreview-2969337157,review,,,
+C042,https://github.com/microsoft/vscode/pull/251512#pullrequestreview-2928960076,review,,,
+C043,https://github.com/microsoft/aspire/pull/9505#discussion_r2106408621,inline_comment,@copilot Rename the path to aspireCliPath,,
+C044,https://github.com/getsentry/sentry/pull/92785#pullrequestreview-2898070649,review,"we should probably update the calls to `calculateCategoryPrepaidUsage` in the usage chart to actually pass the cpe and spend but this is good fallback logic either way
+
+thanks!",,
+C045,https://github.com/microsoft/vscode/pull/251589#pullrequestreview-2932245461,review,,,
+C046,https://github.com/liam-hq/liam/pull/1460#discussion_r2058051332,inline_comment,"I understand, LGTM 👍🏻 ",,
+C047,https://github.com/microsoft/aspire/pull/8577#pullrequestreview-2745562466,review,,,
+C048,https://github.com/microsoft/vscode/pull/250672#pullrequestreview-2900173004,review,,,
+C049,https://github.com/mlflow/mlflow/pull/14265#pullrequestreview-2563273557,review,,,
+C050,https://github.com/mlflow/mlflow/pull/14701#pullrequestreview-2638402509,review,Good addition here - thanks for adding the notification warning @jaceklaskowski ! ,,
