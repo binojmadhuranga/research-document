@@ -1,0 +1,15 @@
+group,grouping,n,pct_substantive,mean_composite
+L >500,size_bucket,20,45.0,3.65
+M ≤500,size_bucket,41,51.2,1.88
+S ≤100,size_bucket,90,31.1,1.61
+XS ≤10,size_bucket,49,16.3,1.06
+False,touches_sensitive,154,31.2,1.61
+True,touches_sensitive,46,39.1,2.15
+False,docs_only,191,32.5,1.71
+True,docs_only,9,44.4,2.22
+False,touches_tests,125,28.8,1.57
+True,touches_tests,75,40.0,2.01
+False,merged,50,28.0,1.02
+True,merged,150,34.7,1.97
+agent,grp,100,30.0,1.55
+human,grp,100,36.0,1.92

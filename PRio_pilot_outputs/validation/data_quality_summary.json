@@ -1,0 +1,10 @@
+{
+  "sampled PRs": 200,
+  "fetched": 200,
+  "missing/deleted": 0,
+  "PRs with any human-reviewer activity": 149,
+  "PRs with substantive review (T_A)": 86,
+  "PRs where requester steering exists": 28,
+  "agent PRs with human co-author commits (mixed)": 28,
+  "events outside observation window (excluded)": 40
+}

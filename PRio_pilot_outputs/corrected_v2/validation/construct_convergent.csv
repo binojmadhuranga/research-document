@@ -1,0 +1,16 @@
+target,other_signal,n,spearman_rho,p_value
+T_B_human_inline,h_reviews,200,0.628,0.0
+T_B_human_inline,h_people,200,0.439,0.0
+T_B_human_inline,h_changes_requested,200,0.216,0.0021
+T_B_human_inline,commits_after_first_feedback,200,0.47,0.0
+T_B_human_inline,hours_feedback_to_close,129,0.463,0.0
+T_C_composite,h_reviews,200,0.928,0.0
+T_C_composite,h_people,200,0.902,0.0
+T_C_composite,h_changes_requested,200,0.271,0.0001
+T_C_composite,commits_after_first_feedback,200,0.446,0.0
+T_C_composite,hours_feedback_to_close,129,0.582,0.0
+h_nontrivial,h_reviews,200,0.605,0.0
+h_nontrivial,h_people,200,0.578,0.0
+h_nontrivial,h_changes_requested,200,0.311,0.0
+h_nontrivial,commits_after_first_feedback,200,0.464,0.0
+h_nontrivial,hours_feedback_to_close,129,0.51,0.0

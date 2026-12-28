@@ -1,0 +1,114 @@
+item_id,url,kind,body,rater1_label,rater2_label
+C001,https://github.com/oven-sh/bun/pull/19851#issuecomment-2902044223,discussion_comment,"<div><sup>Updated 11:18 AM PT - May 22nd, 2025</sup></div>
+
+:x: @Jarred-Sumner, your commit 9b2c6f9f0d2821d03dd53754386f9edcc46f0b6e has 2 failures in [`Build #17119`](https://buildkite.com/bun/bun/builds/17119):
+
+<ul><li><a href=""https://github.com/oven-sh/bun/blob/9b2c6f9f0d2821d03dd53754386f9edcc46f0b6e/test/js/third_party/@duckdb/node-api/duckdb.test.ts""><code>test/js/third_party/@duckdb/node-api/duckdb.test.ts</code></a> - 1 failing on <a href=""https://buildkite.com/bun/bun/builds/17119#0196f910-2da4-4d09-b01e-a89d1a1d9247"">🐧 20.04 x64-baseline</a></li><li><a href=""https://github.com/oven-sh/bun/blob/9b2c6f9f0d2821d03dd53754386f9edcc46f0b6e/test/js/bun/spawn/spawn.test.ts""><code>test/js/bun/spawn/spawn.test.ts</code></a> - 1 failing on <a href=""https://buildkite.com/bun/bun/builds/17119#0196f910-2ddd-43f8-bcd0-5e335303801c"">🪟 2019 x64</a></li>
+<li><a href=""https://github.com/oven-sh/bun/blob/9b2c6f9f0d2821d03dd53754386f9edcc46f0b6e/test/js/bun/spawn/spawn.test.ts""><code>test/js/bu",,
+C002,https://github.com/calcom/cal.diy/pull/19596#issuecomment-2713212209,discussion_comment,conflicts🙂,,
+C003,https://github.com/mlflow/mlflow/pull/15743#pullrequestreview-2841803283,review,LGTM!,,
+C004,https://github.com/getsentry/sentry/pull/92785#pullrequestreview-2898070649,review,"we should probably update the calls to `calculateCategoryPrepaidUsage` in the usage chart to actually pass the cpe and spend but this is good fallback logic either way
+
+thanks!",,
+C005,https://github.com/microsoft/aspire/pull/9620#discussion_r2119327606,inline_comment,@copilot We need an explicit check for DockerfileBuildAnnotation,,
+C006,https://github.com/calcom/cal.diy/pull/21439#issuecomment-2901972590,discussion_comment,"Making it draft until everything's addressed , feel free to make it RFR once done",,
+C007,https://github.com/getsentry/sentry/pull/89131#issuecomment-2789767507,discussion_comment,"I don't know if this is Sentry-wide, but the Insights team always uses ""Beta"" for EA, and ""New"" for GA, and then we remove ""New"" after 2-3 weeks",,
+C008,https://github.com/calcom/cal.diy/pull/19596#discussion_r1987342388,inline_comment,"Thanks, let's fix the tests",,
+C009,https://github.com/prebid/Prebid.js/pull/12813#issuecomment-2723829406,discussion_comment,"Hi
+
+- please fix the CI error
+- I got a `400 Bad Request` on `https://ex-asr.vistarsagency.com/bid?source=ssp1` (testing with integrationExamples/gpt/hello_world.html)",,
+C010,https://github.com/getsentry/sentry/pull/93304#pullrequestreview-2918703465,review,"looks reasonable but idk C#, please test on C# org",,
+C011,https://github.com/liam-hq/liam/pull/861#pullrequestreview-2676726262,review,"LGTM 👍🏻 
+Please review someone more!",,
+C012,https://github.com/mlflow/mlflow/pull/16231#discussion_r2144002569,inline_comment,"```suggestion
+        return ""`threading.Thread()` calls should include a `name` parameter for easier debugging""
+```",,
+C013,https://github.com/getsentry/sentry/pull/89212#pullrequestreview-2757814812,review,sticky for these feels like it would take a ton of real estate but yeah go for it no strong opinion here,,
+C014,https://github.com/microsoft/vscode/pull/252116#discussion_r2160670072,inline_comment,"I suspect that `!foo` is broken now, add a test case to ensure it would be resolved as `foo`",,
+C015,https://github.com/microsoft/vscode/pull/251156#pullrequestreview-2915162110,review,"tested on macos, this does not fix the issue. ",,
+C016,https://github.com/microsoft/aspire/pull/9399#issuecomment-2892369770,discussion_comment,"@adamint can you review -- the person that requested copilot do a job cannot sign off on it.
+
+this seems reasonable, but I see there's another place we log the same thing and I'm not sure whether that one should be removed.
+
+https://github.com/dotnet/aspire/blob/5044bb2e2068f5db4f64ac92c0a23e34eab3b8af/src/Aspire.Dashboard/DashboardWebApplication.cs#L322",,
+C017,https://github.com/calcom/cal.diy/pull/19445#discussion_r1966743686,inline_comment,"Is the empty schema intended? if so, I think we shouldn't need this",,
+C018,https://github.com/mlflow/mlflow/pull/14346#discussion_r1930052486,inline_comment,try-except sounds good. let's add it for safety.,,
+C019,https://github.com/airbytehq/airbyte/pull/51714#issuecomment-2599743139,discussion_comment,[![CLA assistant check](https://cla-assistant.io/pull/badge/signed)](https://cla-assistant.io/airbytehq/airbyte?pullRequest=51714) <br/>All committers have signed the CLA.,,
+C020,https://github.com/calcom/cal.diy/pull/21332#discussion_r2091077335,inline_comment,"IIRC, key of response object should be fieldId. Check if in correct. If it is, update these accordingly. ",,
+C021,https://github.com/liam-hq/liam/pull/2186#discussion_r2167973103,inline_comment,"Yes, the motivation is to remove it completely.",,
+C022,https://github.com/microsoft/aspire/pull/10064#discussion_r2169315755,inline_comment,Can you write a test for this?,,
+C023,https://github.com/airbytehq/airbyte/pull/62108#discussion_r2170808649,inline_comment,"It looks like everything after this long belongs in the ""else"" block of the try clause.",,
+C024,https://github.com/airbytehq/airbyte/pull/57405#issuecomment-2781101253,discussion_comment,[![CLA assistant check](https://cla-assistant.io/pull/badge/signed)](https://cla-assistant.io/airbytehq/airbyte?pullRequest=57405) <br/>All committers have signed the CLA.,,
+C025,https://github.com/liam-hq/liam/pull/1037#pullrequestreview-2730947907,review,LGTM 👍🏻 Thanks!!!,,
+C026,https://github.com/calcom/cal.diy/pull/21332#discussion_r2091083024,inline_comment,Let's split the test into single and multi.,,
+C027,https://github.com/oven-sh/bun/pull/18180#issuecomment-2723047782,discussion_comment,"<div><sup>Updated 6:22 PM PT - Mar 13th, 2025</sup></div>
+
+:x: @nektro, your commit e57f4a7d8b5c22736f8d7694fa96463a21994fd9 has 6 failures in [`Build #13275`](https://buildkite.com/bun/bun/builds/13275):
+
+<ul><li><a href=""https://github.com/oven-sh/bun/blob/e57f4a7d8b5c22736f8d7694fa96463a21994fd9/test/js/node/test/parallel/test-http2-serve-file.js""><code>test/js/node/test/parallel/test-http2-serve-file.js</code></a> - code 1 on <a href=""https://buildkite.com/bun/bun/builds/13275#01959228-4c8a-4f6e-becf-4d04fcb6dbb9"">🪟 2019 x64-baseline</a></li><li><a href=""https://github.com/oven-sh/bun/blob/e57f4a7d8b5c22736f8d7694fa96463a21994fd9/test/js/node/tls/node-tls-context.test.ts""><code>test/js/node/tls/node-tls-context.test.ts</code></a> - 3 failing on <a href=""https://buildkite.com/bun/bun/builds/13275#01959228-4c87-472e-b5cb-3edd7f37acfd"">🪟 2019 x64-baseline</a></li>
+<li><a href=""https://github.com/oven-sh/bun/blob/e57f4a7d8b5c22736f8d7694fa96463a21994fd9/test/js/node/tls/node-tls-contex",,
+C028,https://github.com/getsentry/sentry/pull/85268#discussion_r1960590872,inline_comment,"```suggestion
+type AutomationListRowProps = Automation & {
+```",,
+C029,https://github.com/mlflow/mlflow/pull/16171#pullrequestreview-2912873750,review,LGTM!,,
+C030,https://github.com/calcom/cal.diy/pull/21332#discussion_r2091072231,inline_comment,Also check if form 1 is invisible,,
+C031,https://github.com/liam-hq/liam/pull/598#pullrequestreview-2577128322,review,LGTM 👍🏻 ,,
+C032,https://github.com/novuhq/novu/pull/8469#issuecomment-2954881270,discussion_comment,"
+🤖 **Bug0 QA Agent**
+
+Here are the results of the automated tests for PR #8469:
+
+- ✅ All tests passed
+- Tests completed in 2.2m
+- [View detailed report](https://pub-1e131640b6434cbe88cf7a391f218301.r2.dev/e2e-test-g9kbyjjhda-1749452754501/index.html)
+",,
+C033,https://github.com/oven-sh/bun/pull/18482#issuecomment-2752797456,discussion_comment,"<div><sup>Updated 1:54 PM PT - Mar 26th, 2025</sup></div>
+
+:x: @DonIsaac, your commit 7c56a705554aab4d895ade82cb42d7736fcf8ad2 has 2 failures in [`Build #13984`](https://buildkite.com/bun/bun/builds/13984):
+
+<ul><li><a href=""https://github.com/oven-sh/bun/blob/7c56a705554aab4d895ade82cb42d7736fcf8ad2/test/js/web/fetch/fetch.test.ts""><code>test/js/web/fetch/fetch.test.ts</code></a> - 1 failing on <a href=""https://buildkite.com/bun/bun/builds/13984#0195d41a-02d2-4828-ab96-cccff1bb8283"">🍎 13 aarch64</a></li><li><a href=""https://github.com/oven-sh/bun/blob/7c56a705554aab4d895ade82cb42d7736fcf8ad2/test/js/node/test/parallel/test-http-outgoing-destroy.js""><code>test/js/node/test/parallel/test-http-outgoing-destroy.js</code></a> - code 1 on <a href=""https://buildkite.com/bun/bun/builds/13984#0195d41a-02d2-4828-ab96-cccff1bb8283"">🍎 13 aarch64</a></li>
+<li><a href=""https://github.com/oven-sh/bun/blob/7c56a705554aab4d895ade82cb42d7736fcf8ad2/test/js/node/test/parallel/test-http-outgoing-destroy.",,
+C034,https://github.com/microsoft/aspire/pull/9655#discussion_r2124655015,inline_comment,Drop the changes in this file.,,
+C035,https://github.com/mlflow/mlflow/pull/16009#discussion_r2120562230,inline_comment,"```suggestion
+    # Check for forbidden trace UI iframe in cell outputs
+    if outputs := cell.get(""outputs""):
+```",,
+C036,https://github.com/mlflow/mlflow/pull/16307#discussion_r2153866258,inline_comment,let's remove this method and make the `id` property return `self._generated_id`.,,
+C037,https://github.com/calcom/cal.diy/pull/19445#discussion_r1966744174,inline_comment,"```suggestion
+ listSimpleMembers: authedProcedure.query(async (opts) => {
+  const handler = await importHandler(
+    namespaced(""listSimpleMembers""),
+    () => import(""./listSimpleMembers.handler"")
+  );
+  return handler(opts);
+}),
+```",,
+C038,https://github.com/calcom/cal.diy/pull/21439#issuecomment-2908910623,discussion_comment,"> Making it draft until everything's addressed , feel free to make it RFR once done
+
+this was it , the empty diff was a silly outlook . @Udit-takkar - check and merge, super small PR",,
+C039,https://github.com/microsoft/aspire/pull/9498#discussion_r2106704033,inline_comment,@copilot can you get the column count from the table object?,,
+C040,https://github.com/mlflow/mlflow/pull/14346#discussion_r1930049147,inline_comment,What happens if this fails?,,
+C041,https://github.com/liam-hq/liam/pull/2186#discussion_r2167971441,inline_comment,"
+[nits]
+ Looks good! Just a note — `shell: bash` already implies `bash --noprofile --norc -eo pipefail {0}`, so `set -e` might not be needed.
+
+https://docs.github.com/en/actions/reference/workflow-syntax-for-github-actions
+
+",,
+C042,https://github.com/mlflow/mlflow/pull/16231#discussion_r2143129102,inline_comment,looks like the commit wasn't pushed successfully,,
+C043,https://github.com/liam-hq/liam/pull/1460#discussion_r2058051332,inline_comment,"I understand, LGTM 👍🏻 ",,
+C044,https://github.com/microsoft/aspire/pull/8577#discussion_r2030504088,inline_comment,"Do we use this casing everywhere and does this show up by default?
+```suggestion
+                    ""The app host is incompatible with the CLI and must be updated to a version that supports the {RequiredCapability} capability."",
+```",,
+C045,https://github.com/oven-sh/bun/pull/19742#issuecomment-2889151926,discussion_comment,"<div><sup>Updated 1:44 PM PT - May 18th, 2025</sup></div>
+
+:x: @Jarred-Sumner, your commit 59700e230ec49ce4621f5e03a412bb3fb7963c6b has 54 failures in [`Build #16771`](https://buildkite.com/bun/bun/builds/16771):
+
+<ul><li><a href=""https://github.com/oven-sh/bun/blob/59700e230ec49ce4621f5e03a412bb3fb7963c6b/test/js/bun/spawn/spawn.test.ts""><code>test/js/bun/spawn/spawn.test.ts</code></a> - 1 failing on <a href=""https://buildkite.com/bun/bun/builds/16771#0196e4c1-43b2-4813-8d54-ed43cbc531ff"">🐧 3.21 x64</a></li><li><a href=""https://github.com/oven-sh/bun/blob/59700e230ec49ce4621f5e03a412bb3fb7963c6b/test/integration/next-pages/test/dev-server.test.ts""><code>test/integration/next-pages/test/dev-server.test.ts</code></a> - integer overflow on <a href=""https://buildkite.com/bun/bun/builds/16771#0196e4c1-43c3-4073-8e2f-b49e6a2ef3bb"">🪟 2019 x64</a></li><li><a href=""https://github.com/oven-sh/bun/blob/59700e230ec49ce4621f5e03a412bb3fb7963c6b/test/js/bun/io/bun-write.test.js""><code>test/js/bun/i",,
+C046,https://github.com/getsentry/sentry/pull/94264#issuecomment-3005996403,discussion_comment,"nope, sounds okay to me! ",,
+C047,https://github.com/novuhq/novu/pull/7802#pullrequestreview-2650024578,review,--- ,,
+C048,https://github.com/microsoft/aspire/pull/9655#issuecomment-2937202234,discussion_comment,@radical should we open `*.vsblob.vsassets.io` for this agent per firewall blocks above,,
+C049,https://github.com/mlflow/mlflow/pull/14346#pullrequestreview-2574652662,review,LGTM!,,
+C050,https://github.com/novuhq/novu/pull/7702#discussion_r1951660243,inline_comment,@LetItRock As far as I saw in the preview deployment it would be really cool to make this second drawer a bit shorter in width than the parent subscriber sheet. This will create the stack effect (similar to the new-relic UI).,,

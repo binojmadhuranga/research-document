@@ -1,0 +1,5 @@
+hypothesis,n_hi,n_lo,p_value
+touches_sensitive=True > touches_sensitive=False,46,154,0.2177
+docs_only=False > docs_only=True,191,9,0.8804
+merged=False > merged=True,50,150,1.0
+size M/L > XS/S,61,139,0.0327
