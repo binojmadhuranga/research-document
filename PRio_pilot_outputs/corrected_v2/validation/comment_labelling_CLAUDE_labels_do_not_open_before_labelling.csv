@@ -1,0 +1,51 @@
+﻿item_id,claude_label,reason
+C001,minor,doc-comment wording change requested (explains port meaning); no behaviour change
+C002,substantive,duplicate React key causes missed re-render: real bug
+C003,substantive,agrees to add try-except for error safety (error handling)
+C004,substantive,points out failing type check: real problem to fix
+C005,substantive,asks for a missing test
+C006,social,"bot command (/backport), no review content"
+C007,substantive,tests are failing and must be fixed (thanks + problem -> most important part)
+C008,minor,rename variable to plural
+C009,minor,suggests adding a documentation link
+C010,minor,move class declarations / formatting convention; no behaviour change
+C011,substantive,PR wrongly edits a generated file; instructs agent not to
+C012,minor,marked [nits]: redundant 'set -e'
+C013,substantive,mentions a failing e2e test (plus nits)
+C014,substantive,implementation change: drop matchCount and avoid raw query
+C015,substantive,question about data type assumption (logic)
+C016,substantive,architecture: endpoint belongs in a different controller
+C017,substantive,"design: restructure 300-line file, one function per file"
+C018,minor,UI label naming convention (Beta/New)
+C019,social,"LGTM + general remark, no issue raised"
+C020,substantive,asks for a test snapshot to verify behaviour
+C021,minor,"formatting: trailing comma, one arg per line"
+C022,minor,remove duplicated test; cleanup only
+C023,substantive,asks for an additional test case
+C024,social,"status note about merge conflicts, no code review content"
+C025,minor,code suggestion changing a type declaration line only (naming/style)
+C026,substantive,explains intended behaviour / design decision
+C027,social,LGTM
+C028,minor,argument order convention (optional args last)
+C029,social,"praise + general caution, no specific issue"
+C030,social,bot command (bugbot run)
+C031,substantive,questions whether a line is needed (logic)
+C032,minor,clarifies a step comment's wording; says fine either way
+C033,minor,code simplification (use intersection); same behaviour
+C034,substantive,proposes different git approach (--intent-to-add)
+C035,social,asks someone to repeat a comment; no review content
+C036,substantive,performance impact on tests
+C037,substantive,CI error + 400 Bad Request found while testing
+C038,minor,rename function (fetch -> parse)
+C039,substantive,design question about db package client
+C040,social,LGTM summary of review
+C041,social,praise
+C042,social,conditional LGTM
+C043,social,LGTM
+C044,social,"context remark, no issue raised"
+C045,substantive,diagnostic analysis (thread list) supporting the fix
+C046,substantive,asks for e2e tests
+C047,social,praise / thanks
+C048,substantive,files still use CompiledGraph which breaks: real bug
+C049,social,status update (adding another PR)
+C050,social,LGTM
